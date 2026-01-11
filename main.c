@@ -166,7 +166,7 @@ void Draw()
     ClearBackground(BLACK);
     if (game_state == START)
     {
-        DrawText("A and D keys for left paddle", SCREEN_WIDTH/2-175, SCREEN_HEIGHT/2-96, 24, WHITE);
+        DrawText("W and S keys for left paddle", SCREEN_WIDTH/2-175, SCREEN_HEIGHT/2-96, 24, WHITE);
         DrawText("Press ESC to Exit", SCREEN_WIDTH/2-100, SCREEN_HEIGHT/2-64, 24, GREEN);
         DrawText("Press ENTER to serve", SCREEN_WIDTH/2-135, SCREEN_HEIGHT/2-32, 24, GREEN);
     }
